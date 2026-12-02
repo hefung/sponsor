@@ -27,7 +27,7 @@ jobs:
       - name: Generate sponsors-random.json
         env:
           SPONSOR_FILE: sponsors-random.json
-          SPONSOR_COUNT: "25"
+          SPONSOR_COUNT: "24"
           SPONSOR_DAYS: "90"
         run: |
           node - <<'EOF'
