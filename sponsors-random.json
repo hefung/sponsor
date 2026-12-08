@@ -1,146 +1,146 @@
 [
   {
-    "name": "崔*",
-    "amount": 8,
-    "message": "用了大半年才来支持",
-    "date": "2026-12-07"
-  },
-  {
-    "name": "孟*",
+    "name": "莫*",
     "amount": 1,
-    "message": "第一次打赏",
-    "date": "2026-12-05"
+    "message": "剧集排得挺规整",
+    "date": "2026-12-08"
   },
   {
-    "name": "周洋",
-    "amount": 1,
-    "message": "支持",
-    "date": "2026-12-05"
-  },
-  {
-    "name": "杜勇",
-    "amount": 9.9,
-    "message": "谢谢",
-    "date": "2026-12-02"
-  },
-  {
-    "name": "雷**",
-    "amount": 1,
-    "message": "更新挺快",
-    "date": "2026-12-01"
-  },
-  {
-    "name": "孔*",
-    "amount": 1,
-    "message": "好站",
-    "date": "2026-11-30"
-  },
-  {
-    "name": "严鹏",
+    "name": "邱娟",
     "amount": 5,
-    "message": "感谢作者",
+    "message": "一点心意",
+    "date": "2026-12-05"
+  },
+  {
+    "name": "郝",
+    "amount": 10,
+    "message": "",
     "date": "2026-11-29"
   },
   {
-    "name": "赵敏帅",
+    "name": "黎浩",
+    "amount": 8,
+    "message": "",
+    "date": "2026-11-28"
+  },
+  {
+    "name": "任*",
+    "amount": 5,
+    "message": "",
+    "date": "2026-11-26"
+  },
+  {
+    "name": "方*",
     "amount": 10,
-    "message": "用着舒服",
-    "date": "2026-11-19"
+    "message": "随手支持",
+    "date": "2026-11-25"
   },
   {
-    "name": "邹*",
-    "amount": 1,
-    "message": "加油",
-    "date": "2026-11-12"
+    "name": "冯**",
+    "amount": 15,
+    "message": "支持一下",
+    "date": "2026-11-16"
   },
   {
-    "name": "陈**",
-    "amount": 1,
-    "message": "路过支持",
-    "date": "2026-10-30"
-  },
-  {
-    "name": "邹*",
+    "name": "韦峰",
     "amount": 3,
-    "message": "赞",
-    "date": "2026-10-21"
+    "message": "来了",
+    "date": "2026-11-14"
   },
   {
-    "name": "潘**",
-    "amount": 1,
-    "message": "加载稍慢，内容很值",
-    "date": "2026-10-21"
+    "name": "戴斌",
+    "amount": 9.9,
+    "message": "手机端播放很流畅",
+    "date": "2026-11-13"
   },
   {
-    "name": "白杰洋",
-    "amount": 6,
+    "name": "姜*",
+    "amount": 88,
+    "message": "别停更啊",
+    "date": "2026-11-13"
+  },
+  {
+    "name": "侯梅娟",
+    "amount": 9.9,
+    "message": "收下",
+    "date": "2026-11-09"
+  },
+  {
+    "name": "戴**",
+    "amount": 5,
+    "message": "播放很稳",
+    "date": "2026-10-20"
+  },
+  {
+    "name": "向**",
+    "amount": 3,
     "message": "",
-    "date": "2026-10-16"
+    "date": "2026-10-11"
   },
   {
-    "name": "蒋",
-    "amount": 10,
-    "message": "已收藏",
-    "date": "2026-10-09"
+    "name": "万**",
+    "amount": 15,
+    "message": "",
+    "date": "2026-10-11"
   },
   {
-    "name": "郭**",
+    "name": "魏**",
+    "amount": 5,
+    "message": "",
+    "date": "2026-10-05"
+  },
+  {
+    "name": "曹涛",
     "amount": 20,
-    "message": "线路切换挺快",
-    "date": "2026-10-07"
+    "message": "希望多出些教程",
+    "date": "2026-10-05"
   },
   {
-    "name": "廖生洋",
-    "amount": 6,
-    "message": "自动连播很省事",
-    "date": "2026-10-04"
-  },
-  {
-    "name": "孙",
-    "amount": 1,
-    "message": "挺好的",
-    "date": "2026-10-01"
-  },
-  {
-    "name": "邵艳辉",
-    "amount": 2,
-    "message": "",
-    "date": "2026-10-01"
-  },
-  {
-    "name": "万*",
-    "amount": 1,
-    "message": "",
-    "date": "2026-09-18"
-  },
-  {
-    "name": "武",
-    "amount": 1,
-    "message": "剧集排得挺规整",
-    "date": "2026-09-18"
-  },
-  {
-    "name": "余宁",
-    "amount": 10,
+    "name": "吴文",
+    "amount": 5,
     "message": "分类清楚",
+    "date": "2026-09-29"
+  },
+  {
+    "name": "贺娟辉",
+    "amount": 15,
+    "message": "多上点老片",
+    "date": "2026-09-26"
+  },
+  {
+    "name": "彭",
+    "amount": 5,
+    "message": "加载速度可以",
+    "date": "2026-09-23"
+  },
+  {
+    "name": "陈瑶",
+    "amount": 15,
+    "message": "这个真不错",
+    "date": "2026-09-23"
+  },
+  {
+    "name": "韦**",
+    "amount": 100,
+    "message": "用着舒服",
+    "date": "2026-09-21"
+  },
+  {
+    "name": "叶莉",
+    "amount": 10,
+    "message": "找片子方便多了",
+    "date": "2026-09-18"
+  },
+  {
+    "name": "田*",
+    "amount": 5,
+    "message": "界面干净",
     "date": "2026-09-17"
   },
   {
-    "name": "周**",
-    "amount": 9.9,
-    "message": "希望越做越好",
+    "name": "钱蓉",
+    "amount": 10,
+    "message": "加载稍慢，内容很值",
     "date": "2026-09-14"
-  },
-  {
-    "name": "郑敏军",
-    "amount": 2,
-    "message": "内容很全",
-    "date": "2026-09-08"
-  },
-  {
-    "name": "程静",
-    "amount": 1,
-    "message": "多上点老片",
-    "date": "2026-09-08"
   }
 ]
