@@ -1,146 +1,146 @@
 [
   {
-    "name": "郝",
-    "amount": 1,
+    "name": "吴",
+    "amount": 3,
+    "message": "自动连播很省事",
+    "date": "2026-12-26"
+  },
+  {
+    "name": "贾伟",
+    "amount": 2,
     "message": "",
+    "date": "2026-12-26"
+  },
+  {
+    "name": "魏帆莉",
+    "amount": 6,
+    "message": "来了",
+    "date": "2026-12-25"
+  },
+  {
+    "name": "向伟宇",
+    "amount": 18.8,
+    "message": "已推荐给朋友",
+    "date": "2026-12-24"
+  },
+  {
+    "name": "范",
+    "amount": 5,
+    "message": "随手支持",
+    "date": "2026-12-23"
+  },
+  {
+    "name": "冯*",
+    "amount": 20,
+    "message": "好站",
     "date": "2026-12-21"
   },
   {
-    "name": "秦伟",
-    "amount": 9.9,
-    "message": "祝项目顺利",
-    "date": "2026-12-17"
+    "name": "贾浩",
+    "amount": 5,
+    "message": "列表做得挺舒服",
+    "date": "2026-12-21"
   },
   {
-    "name": "付*",
-    "amount": 15,
+    "name": "谢*",
+    "amount": 5,
     "message": "",
-    "date": "2026-12-17"
-  },
-  {
-    "name": "熊*",
-    "amount": 20,
-    "message": "更新挺快",
     "date": "2026-12-16"
   },
   {
-    "name": "吕斌萍",
-    "amount": 10,
-    "message": "深夜看片不卡",
-    "date": "2026-12-05"
+    "name": "朱怡",
+    "amount": 5,
+    "message": "白嫖挺久了，补一张",
+    "date": "2026-12-13"
   },
   {
     "name": "何*",
-    "amount": 3,
-    "message": "",
-    "date": "2026-12-05"
-  },
-  {
-    "name": "孙**",
-    "amount": 8,
-    "message": "一点心意",
-    "date": "2026-11-17"
-  },
-  {
-    "name": "宋霞",
-    "amount": 100,
-    "message": "有个别源加载慢，还是支持",
-    "date": "2026-11-14"
-  },
-  {
-    "name": "郝**",
-    "amount": 30,
-    "message": "白嫖挺久了，补一张",
-    "date": "2026-11-11"
-  },
-  {
-    "name": "林*",
-    "amount": 10,
-    "message": "第一次打赏",
-    "date": "2026-11-09"
-  },
-  {
-    "name": "陶*",
     "amount": 1,
-    "message": "赞",
-    "date": "2026-11-08"
+    "message": "一点心意",
+    "date": "2026-11-29"
   },
   {
-    "name": "陈*",
-    "amount": 3,
-    "message": "愿长久发展",
-    "date": "2026-11-07"
+    "name": "姚",
+    "amount": 5,
+    "message": "已收藏",
+    "date": "2026-11-27"
   },
   {
-    "name": "潘*",
+    "name": "贺**",
+    "amount": 88,
+    "message": "",
+    "date": "2026-11-25"
+  },
+  {
+    "name": "郝斌",
     "amount": 6,
-    "message": "感谢维护",
-    "date": "2026-11-03"
+    "message": "继续加油",
+    "date": "2026-11-23"
   },
   {
-    "name": "万*",
-    "amount": 10,
-    "message": "小小心意",
-    "date": "2026-10-28"
+    "name": "程林勇",
+    "amount": 15,
+    "message": "希望多出些教程",
+    "date": "2026-11-21"
   },
   {
-    "name": "莫**",
-    "amount": 2,
-    "message": "已 Star",
+    "name": "韦涛",
+    "amount": 15,
+    "message": "辛苦了",
+    "date": "2026-11-12"
+  },
+  {
+    "name": "曾**",
+    "amount": 8,
+    "message": "收藏很久了，来支持下",
+    "date": "2026-11-06"
+  },
+  {
+    "name": "韦*",
+    "amount": 5,
+    "message": "",
     "date": "2026-10-26"
   },
   {
-    "name": "熊*",
-    "amount": 10,
-    "message": "感谢作者",
-    "date": "2026-10-19"
+    "name": "曾**",
+    "amount": 3,
+    "message": "搜索挺准",
+    "date": "2026-10-25"
   },
   {
-    "name": "丁**",
-    "amount": 10,
-    "message": "分类清楚",
-    "date": "2026-10-17"
+    "name": "孟晨伟",
+    "amount": 5,
+    "message": "没广告这点好评",
+    "date": "2026-10-15"
   },
   {
-    "name": "贾丽",
-    "amount": 2,
-    "message": "用了大半年才来支持",
+    "name": "周*",
+    "amount": 8,
+    "message": "赞",
     "date": "2026-10-13"
   },
   {
-    "name": "杜*",
-    "amount": 5,
-    "message": "这个真不错",
-    "date": "2026-10-10"
+    "name": "苏*",
+    "amount": 6,
+    "message": "剧集排得挺规整",
+    "date": "2026-10-11"
   },
   {
-    "name": "石**",
-    "amount": 5,
-    "message": "挺好的",
-    "date": "2026-10-09"
-  },
-  {
-    "name": "于浩华",
-    "amount": 5,
-    "message": "路过支持",
-    "date": "2026-10-04"
-  },
-  {
-    "name": "邱*",
-    "amount": 5,
+    "name": "苏*",
+    "amount": 10,
     "message": "",
-    "date": "2026-09-28"
+    "date": "2026-10-07"
   },
   {
-    "name": "曾洋",
+    "name": "戴*",
     "amount": 20,
-    "message": "自动连播很省事",
-    "date": "2026-09-28"
+    "message": "多上点老片",
+    "date": "2026-10-06"
   },
   {
-    "name": "熊倩力",
-    "amount": 18.8,
-    "message": "帮大忙了",
-    "date": "2026-09-26"
+    "name": "向*",
+    "amount": 5,
+    "message": "支持一下",
+    "date": "2026-10-03"
   }
 ]
